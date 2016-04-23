@@ -1,0 +1,1 @@
+We do not collect or track any personal or device information.
